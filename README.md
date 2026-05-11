@@ -15,11 +15,8 @@ Therefore, the Jupyter notebook `Payoff_function_study_copie.ipynb` is provided 
 ## How to Use This Repository
 
 1.  **Explore the Analysis**: You can view the complete study, including all code, visualizations, and outputs, by opening the `Payoff_function_study_copie.md` file or by viewing the `Payoff_function_study_copie.ipynb` notebook directly on GitHub.
-2.  **Understand the Methodology**: The notebook and the paper provide a detailed explanation of the model-free super-hedging approach.
-3.  **Required Libraries**: If you wish to reproduce a similar analysis, the primary Python libraries used are:
-    ```bash
-    pip install numpy pandas matplotlib seaborn tqdm
-    ```
+
+
 
 ---
 
