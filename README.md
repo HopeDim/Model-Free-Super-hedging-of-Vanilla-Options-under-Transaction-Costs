@@ -1,6 +1,6 @@
 # Super-hedging Strategies for Vanilla Options
 
-This repository contains a numerical analysis of super-hedging strategies for vanilla options under proportional transaction costs, based on the model-free approach presented in the paper "Pricing Vanilla Options under transaction costs: A Model-Free Approach".
+This repository contains a numerical analysis of super-hedging strategies for vanilla options under proportional transaction costs, based on the model-free approach.
 
 The analysis is performed for both one-step and multi-step models, considering different moneyness states for the options.
 
